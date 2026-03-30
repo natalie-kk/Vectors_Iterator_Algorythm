@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Vectors_Iterator_Algorythm/Vectors_Iterator_Algorythm.vcxproj" />
+</Solution>
